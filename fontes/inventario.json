@@ -17,8 +17,10 @@
     },
     "petshop": {
       "arquivo": "fontes/ramos/petshop.jpg",
-      "status": "disponivel",
-      "usada_em": [],
+      "status": "usada",
+      "usada_em": [
+        "p1215_petshop"
+      ],
       "obs": "Cartão sem notificação de WhatsApp: sobrepor notif() como em p1103_lavajato.py."
     },
     "lavajato": {
